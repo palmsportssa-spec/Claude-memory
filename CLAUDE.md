@@ -44,5 +44,9 @@ Newest first. One short entry per session: what we did and what comes next.
 - 2026-12-07 (Claude app, recovered from notes): approved the 7-shot Higgsfield
   photo set for the PALM raglan tee; worked on the PALM AI CEO agents and WhatSync.
 
-- 2026-12-08: Set up memory. Checked for claude-mem, installed and tested
-  Cowork Memory, created this file. Filled in "About me". Next: plan the sportswear brand.
+- 2026-12-08: Set up memory (this repo + CLAUDE.md; Cowork Memory installed but
+  its database doesn't survive cloud sessions). Recovered PALM history from
+  earlier sessions. Saved the approved raglan tee 7-shot set to
+  `references/palm-raglan-tee/` and set the standing rule: same style and same
+  model for every product. No new images were generated today.
+  Next: user sends the next product (shorts) → make its 7-shot set in Higgsfield.
