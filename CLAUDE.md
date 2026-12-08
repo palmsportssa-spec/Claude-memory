@@ -35,6 +35,10 @@ something worth remembering, add it here, then commit and push.
   agents, via WhatSync. Status unknown: check how far the group and agent setup got.
 - **Social page analysis** (Nov 29): analyze PALM's social page through Windsor.ai.
 
+## Logs
+- Higgsfield image log (all generations, prompts, ids, image links):
+  `logs/higgsfield-log.md`. Add new generations to it at the end of each session.
+
 ## Decisions
 - 2026-12-08: Wanted claude-mem, which isn't in the claude.ai plugin catalog.
   Installed Cowork Memory instead. To install the original claude-mem on my own
