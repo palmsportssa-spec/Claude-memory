@@ -25,6 +25,10 @@ something worth remembering, add it here, then commit and push.
   front, back, 45° side, full-length on model, waist-up on model, fabric macro,
   logo macro. Use this style for all future products: same model, only the
   product changes. Photos and full spec: `references/palm-raglan-tee/`. Next: shorts (user will send photos).
+- **PALM padel look** (Dec 8, made in Higgsfield from the Claude app): padel tee
+  (white / dusty mauve split, royal blue raglan stripes and collar), white padel
+  shorts, white socks. Last step: edit making the tee slightly longer. Details and
+  final waist-up photo: `references/palm-padel-tee/`.
 - **PALM AI CEO.** Multi-agent system in Claude: a CEO plus analyst, inventory,
   marketing, competitors, product, finance, creative and motion agents. Agent
   names: بتال, داني, أمل سلطان, ماريا. Plan: WhatsApp group with the user and the
@@ -41,6 +45,9 @@ something worth remembering, add it here, then commit and push.
 ## Session log
 Newest first. One short entry per session: what we did and what comes next.
 
+- 2026-12-08 (Claude app, ~08:30-08:53 UTC, found in Higgsfield history): made
+  the 7-shot sets for the PALM padel tee, white padel shorts and socks; last
+  image was an edit lengthening the padel tee. Saved to `references/palm-padel-tee/`.
 - 2026-12-08: Set up memory (this repo + CLAUDE.md; Cowork Memory installed but
   its database doesn't survive cloud sessions). Recovered PALM history from
   earlier sessions. Saved the approved raglan tee 7-shot set to
