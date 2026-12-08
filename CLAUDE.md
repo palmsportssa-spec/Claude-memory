@@ -20,7 +20,7 @@ something worth remembering, add it here, then commit and push.
   background, ghost mannequin, soft shadowless light, 4:5 vertical. Shots: hero
   front, back, 45° side, full-length on model, waist-up on model, fabric macro,
   logo macro. Use this style for all future products: same model, only the
-  product changes. Next: shorts (user will send photos).
+  product changes. Photos and full spec: `references/palm-raglan-tee/`. Next: shorts (user will send photos).
 - **PALM AI CEO.** Multi-agent system in Claude: a CEO plus analyst, inventory,
   marketing, competitors, product, finance, creative and motion agents. Agent
   names: بتال, داني, أمل سلطان, ماريا. Plan: WhatsApp group with the user and the
