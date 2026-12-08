@@ -1,0 +1,147 @@
+[
+ {
+  "n": 1,
+  "id": "41aea96d-6332-43bf-9597-35f5706a2b93",
+  "file": "images/palm-raglan-tee/20261207-hero-front.png"
+ },
+ {
+  "n": 2,
+  "id": "0f3e7961-aca9-447f-a40a-c9b6848b22ed",
+  "file": "images/palm-raglan-tee/20261207-logo-macro.png"
+ },
+ {
+  "n": 3,
+  "id": "f267f11e-7a92-4036-8486-31e4812b97e1",
+  "file": "images/palm-raglan-tee/20261207-side-45.png"
+ },
+ {
+  "n": 4,
+  "id": "2c4654a6-7b94-482c-bbcc-aff79a5598fd",
+  "file": "images/palm-raglan-tee/20261207-model-full-length.png"
+ },
+ {
+  "n": 5,
+  "id": "c132f9d2-6c21-4b71-89ce-89622c641ee1",
+  "file": "images/palm-raglan-tee/20261207-fabric-macro.png"
+ },
+ {
+  "n": 6,
+  "id": "0084b1c8-b81d-47f5-9b1a-d28bf10e1a93",
+  "file": "images/palm-raglan-tee/20261207-model-waist-up.png"
+ },
+ {
+  "n": 7,
+  "id": "3f0cce1a-e101-4d81-998a-7fa994d19274",
+  "file": "images/palm-raglan-tee/20261207-back.png"
+ },
+ {
+  "n": 8,
+  "id": "addbc3dd-4f38-4659-9454-71cff61c8a3d",
+  "file": "images/palm-padel-shorts/20261208-side-45.png"
+ },
+ {
+  "n": 9,
+  "id": "9df10509-aac3-44c7-9160-ae92c38f70e3",
+  "file": "images/palm-padel-look/20261208-model-waist-up.png"
+ },
+ {
+  "n": 10,
+  "id": "e250ec78-7064-4923-86e7-e54c67f33d8d",
+  "file": "images/palm-padel-shorts/20261208-back.png"
+ },
+ {
+  "n": 11,
+  "id": "2e79edf8-22e6-4793-9ff1-52219dab92b8",
+  "file": "images/palm-padel-shorts/20261208-front.png"
+ },
+ {
+  "n": 12,
+  "id": "c95b5a1e-b96d-48e6-81df-be4eb28feee7",
+  "file": "images/palm-padel-tee/20261208-hero-front.png"
+ },
+ {
+  "n": 13,
+  "id": "5608a01a-1e08-49ac-b53b-23b2b5f00b23",
+  "file": "images/palm-padel-look/20261208-model-waist-down.png"
+ },
+ {
+  "n": 14,
+  "id": "7cdf696c-e416-4f07-b54c-4805234c1d84",
+  "file": "images/palm-padel-tee/20261208-fabric-macro.png"
+ },
+ {
+  "n": 15,
+  "id": "a3914b3d-0bc3-41ee-a44c-6057a9302d94",
+  "file": "images/palm-padel-tee/20261208-back.png"
+ },
+ {
+  "n": 16,
+  "id": "1252313d-5406-4ba8-9523-97b681995d74",
+  "file": "images/palm-padel-tee/20261208-logo-macro.png"
+ },
+ {
+  "n": 17,
+  "id": "94432709-c446-46f2-8a54-4218000450b7",
+  "file": "images/palm-padel-look/20261208-model-lower-leg.png"
+ },
+ {
+  "n": 18,
+  "id": "15245ebe-c1af-4040-8eda-a9de1873773c",
+  "file": "images/palm-padel-socks/20261208-logo-macro.png"
+ },
+ {
+  "n": 19,
+  "id": "93220cac-3571-42aa-be5c-7627f31081d9",
+  "file": "images/palm-padel-tee/20261208-side-45.png"
+ },
+ {
+  "n": 20,
+  "id": "49df9e1b-2563-44d1-81ce-17ef6cb0751d",
+  "file": "images/palm-padel-look/20261208-model-full-length.png"
+ },
+ {
+  "n": 21,
+  "id": "0231ac0b-0ca9-4b44-8dfe-ceabf7566b33",
+  "file": "images/palm-padel-socks/20261208-flat.png"
+ },
+ {
+  "n": 22,
+  "id": "71461e6c-6d44-4356-87ce-bf0e04efbd58",
+  "file": "images/palm-padel-shorts/20261208-logo-macro.png"
+ },
+ {
+  "n": 23,
+  "id": "e1cba919-08df-4fc0-b094-f3f29a185085",
+  "file": "images/palm-padel-look/20261208-model-full-length-back.png"
+ },
+ {
+  "n": 24,
+  "id": "fb8b026c-989d-4b27-9f34-48c18799033e",
+  "file": "images/palm-padel-tee/20261208-side-45-v2.png"
+ },
+ {
+  "n": 25,
+  "id": "bbd08ef1-f091-4503-b9a3-ee56c543777b",
+  "file": "images/palm-padel-look/20261208-model-waist-down-v2.png"
+ },
+ {
+  "n": 26,
+  "id": "302f603d-0fe3-4f78-a18e-411f1542d087",
+  "file": "images/palm-padel-look/20261208-model-waist-up-v2.png"
+ },
+ {
+  "n": 27,
+  "id": "3261bc41-6cd8-4c87-ac20-29f9a01e5978",
+  "file": "images/palm-padel-tee/20261208-hero-front-v2.png"
+ },
+ {
+  "n": 28,
+  "id": "47282495-a90f-4a7f-b33e-a4c079273c01",
+  "file": "images/palm-padel-look/20261208-model-full-length-v2.png"
+ },
+ {
+  "n": 29,
+  "id": "0c8cc3f3-5fcb-4b1e-983e-fcbaa38ef28f",
+  "file": "images/palm-padel-look/20261208-model-waist-up-v3-longer-tee.png"
+ }
+]

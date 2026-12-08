@@ -36,6 +36,8 @@ something worth remembering, add it here, then commit and push.
 - **Social page analysis** (Nov 29): analyze PALM's social page through Windsor.ai.
 
 ## Logs
+- All Higgsfield images saved as files in `images/<product>/` (raglan tee,
+  padel tee, padel shorts, padel socks, padel look on model). `-v2`/`-v3` = redo.
 - Higgsfield image log (all generations, prompts, ids, image links):
   `logs/higgsfield-log.md`. Add new generations to it at the end of each session.
 
