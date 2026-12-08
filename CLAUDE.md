@@ -5,13 +5,15 @@ Claude: keep it up to date. When we finish something, make a decision, or learn
 something worth remembering, add it here, then commit and push.
 
 ## About me
-- (Add your name, role and what you mainly work on.)
+- Owner of a sportswear brand (براند ملابس رياضي).
+- Wants Claude's help building the brand and the business.
 
 ## Preferences
-- (How I like answers, formatting, tools and so on.)
+- Writes in Arabic: reply in Arabic.
 
 ## Projects
-- (One line per project: what it is and where it stands.)
+- Sportswear brand: early stage, planning to start. Details still to be added
+  (name, products, target customers, sales channels).
 
 ## Decisions
 - 2026-12-08: Wanted claude-mem, which isn't in the claude.ai plugin catalog.
@@ -24,4 +26,4 @@ something worth remembering, add it here, then commit and push.
 Newest first. One short entry per session: what we did and what comes next.
 
 - 2026-12-08: Set up memory. Checked for claude-mem, installed and tested
-  Cowork Memory, created this file. Next: fill in "About me" and "Projects".
+  Cowork Memory, created this file. Filled in "About me". Next: plan the sportswear brand.
