@@ -5,15 +5,27 @@ Claude: keep it up to date. When we finish something, make a decision, or learn
 something worth remembering, add it here, then commit and push.
 
 ## About me
-- Owner of a sportswear brand (براند ملابس رياضي).
+- Owner of the sports apparel brand **PALM** (براند ملابس رياضي).
 - Wants Claude's help building the brand and the business.
 
 ## Preferences
 - Writes in Arabic: reply in Arabic.
+- Image generation: use Higgsfield only (tried Adobe, didn't like the results).
+- WhatsApp: connect through WhatSync, for Claude and the agents only. Not Make.
+- Social page analysis: use Windsor.ai (switched from Metricool).
 
 ## Projects
-- Sportswear brand: early stage, planning to start. Details still to be added
-  (name, products, target customers, sales channels).
+- **PALM product photography.** Approved reference style (Dec 7): the 7-shot
+  Higgsfield e-commerce set for the grey/black raglan training tee. Pure white
+  background, ghost mannequin, soft shadowless light, 4:5 vertical. Shots: hero
+  front, back, 45° side, full-length on model, waist-up on model, fabric macro,
+  logo macro. Use this style for all future products: same model, only the
+  product changes. Next: shorts (user will send photos).
+- **PALM AI CEO.** Multi-agent system in Claude: a CEO plus analyst, inventory,
+  marketing, competitors, product, finance, creative and motion agents. Agent
+  names: بتال, داني, أمل سلطان, ماريا. Plan: WhatsApp group with the user and the
+  agents, via WhatSync. Status unknown: check how far the group and agent setup got.
+- **Social page analysis** (Nov 29): analyze PALM's social page through Windsor.ai.
 
 ## Decisions
 - 2026-12-08: Wanted claude-mem, which isn't in the claude.ai plugin catalog.
@@ -24,6 +36,9 @@ something worth remembering, add it here, then commit and push.
 
 ## Session log
 Newest first. One short entry per session: what we did and what comes next.
+
+- 2026-12-07 (Claude app, recovered from notes): approved the 7-shot Higgsfield
+  photo set for the PALM raglan tee; worked on the PALM AI CEO agents and WhatSync.
 
 - 2026-12-08: Set up memory. Checked for claude-mem, installed and tested
   Cowork Memory, created this file. Filled in "About me". Next: plan the sportswear brand.
