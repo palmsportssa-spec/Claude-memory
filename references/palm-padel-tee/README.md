@@ -10,12 +10,12 @@ model as `../palm-raglan-tee/`.
 - Small black rubberised palm-tree logo on the mauve chest panel.
 - White inner neck tape printed with black "PALM".
 - Smooth technical polyester.
-- Length: hem sits just below the shorts waistband (the last edit made it a few cm longer).
+- Length: ORIGINAL length (approved). The "make it longer" edit was cancelled by the user on 2026-12-08.
 
 ## Same look also had
 - PALM white padel shorts (black italic "PALM" wordmark near the leg hem).
 - PALM white crew-length socks (black knitted palm-tree icon + "PALM").
 
 ## Saved here
-- `model-waist-up-front.png`: final waist-up front shot on the model, after the
-  "make the tee slightly longer" edit (the last image worked on, 08:52 UTC).
+- `model-waist-up-front.png`: approved waist-up front shot on the model, original
+  tee length (same as `images/palm-padel-look/20261208-model-waist-up-v2.png`).

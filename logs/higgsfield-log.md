@@ -205,7 +205,7 @@ Oldest first. Full raw data: `higgsfield-2026-12-08.json`.
 
 ### 29. 08:52 UTC · seedream_5_5
 - id: `0c8cc3f3-5fcb-4b1e-983e-fcbaa38ef28f`
-- file: `../images/palm-padel-look/20261208-model-waist-up-v3-longer-tee.png`
+- file: none. **CANCELLED by the user** (tee stays at original length); image deleted.
 - image: https://d8j0ntlcm91z4.cloudfront.net/user_3N9Pyen208kFo7Pi1sevahMGxoq/hf_20261208_085249_0c8cc3f3-5fcb-4b1e-983e-fcbaa38ef28f.png
 
 > Edit this photo: make the t-shirt slightly longer so its hem sits just a little below the waistband line (a few centimetres longer than now). Extend the existing white and dusty mauve panels straight down with the same seam position and the same fabric. Keep EVERYTHING else exactly unchanged: same model, face, pose, expression, lighting, white background, framing, crop, colours, logo, collar and sleeves.
