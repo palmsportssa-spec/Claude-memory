@@ -31,11 +31,15 @@ something worth remembering, add it here, then commit and push.
   cancelled by the user. Details and
   final waist-up photo: `references/palm-padel-tee/`.
 - **PALM black/sage look** (Dec 8): tee (black/sage split, peach raglan stripes),
-  shorts (black, sage/peach side panels), black socks. User sent 14 real photos:
-  `products/palm-black-sage-look/` (photos + spec). NOT generated yet: uploading
-  to Higgsfield needs host `upload.higgsfield.ai` allowed in the environment
-  (approval prompts get denied in the app; user must add it in settings), or
-  upload the photos through Higgsfield's upload widget.
+  shorts (black, sage/peach side panels), black socks. Real photos + spec:
+  `products/palm-black-sage-look/`. Shot set already made in the Claude app:
+  `images/app-2026-12-08/look01-tee-black-sage-peach/`.
+- **Dec 8 Claude app work (248 images):** 13 apparel looks (tees, polos, zip
+  polos, each with shorts + socks, same model and style) and 2 padel rackets
+  (PALM EXTREME 1.0, PALM PRO PRECISION 1.0) with packaging shots. All in
+  `images/app-2026-12-08/<look>/`; prompts in `logs/higgsfield-log.md`.
+- Uploading photos to Higgsfield from Claude Code needs `upload.higgsfield.ai`
+  in the environment's Allowed domains (approval prompts get denied in the app).
 - **PALM AI CEO.** Multi-agent system in Claude: a CEO plus analyst, inventory,
   marketing, competitors, product, finance, creative and motion agents. Agent
   names: بتال, داني, أمل سلطان, ماريا. Plan: WhatsApp group with the user and the
@@ -58,9 +62,12 @@ something worth remembering, add it here, then commit and push.
 ## Session log
 Newest first. One short entry per session: what we did and what comes next.
 
+- 2026-12-08 (Claude app, 11:34-17:25 UTC, recovered from Higgsfield history):
+  13 apparel looks + PALM EXTREME 1.0 and PRO PRECISION 1.0 rackets with
+  packaging, 248 images. Saved to `images/app-2026-12-08/`.
 - 2026-12-08 (later): downloaded all 29 Higgsfield images into `images/`;
   cancelled the padel tee lengthening; saved the black/sage look photos and spec.
-  Next: generate the black/sage look shot set in Higgsfield.
+  (The black/sage shot set turned out to be already made in the Claude app.)
 - 2026-12-08 (Claude app, ~08:30-08:53 UTC, found in Higgsfield history): made
   the 7-shot sets for the PALM padel tee, white padel shorts and socks; an edit
   lengthening the padel tee was made, then cancelled by the user (original length
