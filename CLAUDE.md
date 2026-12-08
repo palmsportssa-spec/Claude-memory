@@ -11,6 +11,10 @@ something worth remembering, add it here, then commit and push.
 ## Preferences
 - Writes in Arabic: reply in Arabic.
 - Image generation: use Higgsfield only (tried Adobe, didn't like the results).
+- **Standing rule for product photos:** whenever the user sends a new product,
+  make the 7-shot set in the exact style of `references/palm-raglan-tee/`. Always
+  use the SAME model (character) from those photos. Never change the model's
+  face, hair, build or look. Only the product changes.
 - WhatsApp: connect through WhatSync, for Claude and the agents only. Not Make.
 - Social page analysis: use Windsor.ai (switched from Metricool).
 
